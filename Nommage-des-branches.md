@@ -4,7 +4,7 @@ Comment bien nommer les branches ????
 __Une feature c'est l'équivalent d'un ticket__.
 
 ## Créer une branche
-```bash
+```git
 git branch mabranche monparent
 ```
 
