@@ -1,6 +1,7 @@
 Comment bien nommer les branches ????
 
-C'est quoi une feature ??????? : __Une feature c'est l'équivalent un ticket__.
+## C'est quoi une branche ?
+__Une feature c'est l'équivalent d'un ticket__.
 
 ## Créer une branche
 git branch mabranche monparent
